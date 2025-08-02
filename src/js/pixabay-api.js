@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_KEY = '50678696-ed6f097088bf5690dd98584b9';
+const API_KEY = '51592963-48219a683fda327b2179667c8';
 const BASE_URL = 'https://pixabay.com/api/';
 
 export function getImagesByQuery(query, page = 1) {
